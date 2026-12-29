@@ -1,0 +1,8 @@
+{
+  "topic": "Start",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a fresh task without completing it",
+  "expect": "The started task is distinct from a completed task",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
