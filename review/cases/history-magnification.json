@@ -1,0 +1,8 @@
+{
+  "topic": "History",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Compare yesterday and today after logging one task each",
+  "expect": "Entries appear against the correct dates",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
