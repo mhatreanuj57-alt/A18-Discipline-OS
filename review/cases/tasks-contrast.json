@@ -1,0 +1,8 @@
+{
+  "topic": "Tasks",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Add Read chapter 4 for today",
+  "expect": "Exactly one task appears under today",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
