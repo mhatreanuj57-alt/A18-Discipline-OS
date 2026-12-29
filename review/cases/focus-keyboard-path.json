@@ -1,0 +1,8 @@
+{
+  "topic": "Focus",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a short focus session then exit",
+  "expect": "Elapsed time reflects the session rather than the whole day",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
