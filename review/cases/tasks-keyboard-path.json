@@ -1,0 +1,8 @@
+{
+  "topic": "Tasks",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Add Read chapter 4 for today",
+  "expect": "Exactly one task appears under today",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
