@@ -1,0 +1,8 @@
+{
+  "topic": "Tasks",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Add Read chapter 4 for today",
+  "expect": "Exactly one task appears under today",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
