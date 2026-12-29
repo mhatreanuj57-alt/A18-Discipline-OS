@@ -1,0 +1,8 @@
+{
+  "topic": "Start",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a fresh task without completing it",
+  "expect": "The started task is distinct from a completed task",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
