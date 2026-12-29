@@ -1,0 +1,8 @@
+{
+  "topic": "Offline",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Disable connectivity and review saved tasks",
+  "expect": "Existing records remain accessible",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
