@@ -1,0 +1,8 @@
+{
+  "topic": "Focus",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a short focus session then exit",
+  "expect": "Elapsed time reflects the session rather than the whole day",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
