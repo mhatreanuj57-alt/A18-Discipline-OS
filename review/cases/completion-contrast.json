@@ -1,0 +1,8 @@
+{
+  "topic": "Completion",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Complete one of two tasks",
+  "expect": "Only the selected task counts as complete",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
