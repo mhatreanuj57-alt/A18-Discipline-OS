@@ -1,0 +1,8 @@
+{
+  "topic": "Start",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a fresh task without completing it",
+  "expect": "The started task is distinct from a completed task",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
