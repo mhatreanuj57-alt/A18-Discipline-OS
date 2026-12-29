@@ -1,0 +1,8 @@
+{
+  "topic": "Offline",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Disable connectivity and review saved tasks",
+  "expect": "Existing records remain accessible",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
