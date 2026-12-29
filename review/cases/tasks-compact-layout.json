@@ -1,0 +1,8 @@
+{
+  "topic": "Tasks",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Add Read chapter 4 for today",
+  "expect": "Exactly one task appears under today",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
