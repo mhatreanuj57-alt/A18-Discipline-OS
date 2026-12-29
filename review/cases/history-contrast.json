@@ -1,0 +1,8 @@
+{
+  "topic": "History",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Compare yesterday and today after logging one task each",
+  "expect": "Entries appear against the correct dates",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
