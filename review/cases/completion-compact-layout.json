@@ -1,0 +1,8 @@
+{
+  "topic": "Completion",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Complete one of two tasks",
+  "expect": "Only the selected task counts as complete",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
