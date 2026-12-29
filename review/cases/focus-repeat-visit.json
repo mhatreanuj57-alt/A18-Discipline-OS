@@ -1,0 +1,8 @@
+{
+  "topic": "Focus",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a short focus session then exit",
+  "expect": "Elapsed time reflects the session rather than the whole day",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
