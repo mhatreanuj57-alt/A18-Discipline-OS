@@ -1,0 +1,8 @@
+{
+  "topic": "Focus",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Start a short focus session then exit",
+  "expect": "Elapsed time reflects the session rather than the whole day",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
