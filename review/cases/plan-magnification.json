@@ -1,0 +1,8 @@
+{
+  "topic": "Plan",
+  "setup": "Local Android test profile with a blank day",
+  "exercise": "Inspect the predefined plan alongside a personal task",
+  "expect": "Personal work remains distinguishable",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
