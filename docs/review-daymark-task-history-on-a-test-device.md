@@ -23,3 +23,9 @@ Confirm the priority changes while the deadline and original note text survive.
 On a test profile leave one scheduled item unfinished across a day boundary.
 
 Compare its history entry with a completed item from the same date. Missed work must not count as completed.
+
+## Inspect previous plan records
+
+Before replacing a plan in a disposable profile add a unique note to an existing responsibility.
+
+Find the archived responsibility in Previous plan and compare the note and history with the baseline.
