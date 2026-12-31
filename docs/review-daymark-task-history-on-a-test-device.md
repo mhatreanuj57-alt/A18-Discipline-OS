@@ -5,3 +5,9 @@
 Create two test tasks with the same name and different deadlines. Complete the earlier task.
 
 Verify only the intended deadline is marked complete in the daily list and history.
+
+## Track subtask progress
+
+Add two subtasks, finish one and reopen the parent.
+
+Compare the checked child and remaining count. Verify reopening does not complete the second child.
