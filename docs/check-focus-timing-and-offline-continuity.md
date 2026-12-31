@@ -17,3 +17,9 @@ Compare both task histories. A single session should be credited only to the lin
 Complete one short focus interval followed by a break of a different length.
 
 Compare the work total with the focus duration alone to catch accidental break credit.
+
+## Review sound selection persistence
+
+Select different local sounds for interval start and finish on a test device. Reopen settings.
+
+Check both selections retain their respective labels without changing system volume.
