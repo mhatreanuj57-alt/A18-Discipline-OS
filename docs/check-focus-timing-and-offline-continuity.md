@@ -23,3 +23,9 @@ Compare the work total with the focus duration alone to catch accidental break c
 Select different local sounds for interval start and finish on a test device. Reopen settings.
 
 Check both selections retain their respective labels without changing system volume.
+
+## Check offline relaunch
+
+On an already offline test device save a sample task, close the app and reopen it.
+
+Verify the task and local history are available before any connection is restored.
